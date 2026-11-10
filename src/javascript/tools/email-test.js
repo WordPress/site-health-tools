@@ -23,7 +23,7 @@ jQuery( document ).ready( function( $ ) {
 				$( '#tools-mail-check-response-holder .spinner' ).removeClass( 'is-active' );
 				$( '#tools-mail-check-response-holder' ).parent().css( 'height', 'auto' );
 				$( '#tools-mail-check-response-holder' ).html( response.data.message );
-			}
+			},
 		);
 	} );
 } );

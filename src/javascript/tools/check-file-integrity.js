@@ -18,7 +18,7 @@ jQuery( document ).ready( function( $ ) {
 				$( '#tools-file-integrity-response-holder .spinner' ).removeClass( 'is-active' );
 				$( '#tools-file-integrity-response-holder' ).parent().css( 'height', 'auto' );
 				$( '#tools-file-integrity-response-holder' ).html( response.data.message );
-			}
+			},
 		);
 	} );
 
@@ -43,7 +43,7 @@ jQuery( document ).ready( function( $ ) {
 				$( '#site-health-diff-modal #site-health-diff-modal-diff' ).html( response.data.message );
 				$( '#site-health-diff-modal #site-health-diff-modal-content h3' ).html( file );
 				$( '#site-health-diff-modal #site-health-diff-modal-content .spinner' ).removeClass( 'is-active' );
-			}
+			},
 		);
 	} );
 } );

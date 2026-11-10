@@ -41,7 +41,7 @@ class Debug_Log_Viewer extends Site_Health_Tool {
 		}
 
 		// Only read the last 200k of the log file to avoid out of memory errors.
-		$debug_log = file_get_contents( $logfile, null, null, max( 0, filesize( $logfile ) - 200000 ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- `file_get_contents` used to retrieve contents of local file.
+		$debug_log = file_get_contents( $logfile, false, null, max( 0, filesize( $logfile ) - 200000 ) ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- `file_get_contents` used to retrieve contents of local file.
 
 		if ( false === $debug_log ) {
 			return sprintf(

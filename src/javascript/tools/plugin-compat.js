@@ -34,7 +34,7 @@ jQuery( document ).ready( function( $ ) {
 				$( '.supported-version', $nextPlugin ).append( response.version );
 
 				HealthCheckToolsPluginCompatTest();
-			}
+			},
 		);
 	}
 } );

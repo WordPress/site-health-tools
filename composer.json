@@ -12,13 +12,13 @@
 		"ext-json": "*"
 	},
 	"require-dev": {
-		"dealerdirect/phpcodesniffer-composer-installer": "~1.0.0",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
 		"wp-coding-standards/wpcs": "^3.4.1",
-		"phpunit/phpunit": "~7.4.0",
+		"phpunit/phpunit": "^8.5",
 		"phpcompatibility/phpcompatibility-wp": "*",
-		"phpstan/phpstan": "^1.4",
-		"szepeviktor/phpstan-wordpress": "^1.0",
-		"phpstan/extension-installer": "^1.1"
+		"phpstan/phpstan": "^1.12",
+		"szepeviktor/phpstan-wordpress": "^1.3",
+		"phpstan/extension-installer": "^1.4"
 	},
 	"scripts": {
 		"lint": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcs --report=summary,source",

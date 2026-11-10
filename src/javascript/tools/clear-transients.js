@@ -13,7 +13,7 @@ jQuery( document ).ready( function( $ ) {
 			data,
 			function( response ) {
 				$( '#tools-clear-transients-response-holder' ).html( response.data.message );
-			}
+			},
 		);
 	} );
 } );
