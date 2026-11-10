@@ -1,8 +1,8 @@
 === Site Health Tools ===
 Tags: health check, site health
 Contributors: Clorith
-Requires at least: 5.8
-Requires PHP: 7.1
+Requires at least: 6.4
+Requires PHP: 7.2
 Tested up to: 7.1
 Stable tag: 1.0.1
 License: GPLv2

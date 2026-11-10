@@ -10,7 +10,9 @@
  * Description: A plugin that adds tools to the Site Health page in WordPress.
  * Version: 1.0.1
  * Author: Clorith
- * Requires PHP: 7.1
+ * Requires at least: 6.4
+ * Requires PHP: 7.2
+ * Tested up to: 7.1
  * License: GPLv2
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: site-health-tools

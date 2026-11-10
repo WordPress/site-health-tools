@@ -4,8 +4,8 @@
 
 	<rule ref="PHPCompatibilityWP"/>
 
-	<!-- WordPress Core currently supports PHP 7.1+. -->
-	<config name="testVersion" value="7.1-"/>
+	<!-- The plugin supports PHP 7.2+. -->
+	<config name="testVersion" value="7.2-"/>
 
 	<!-- Only scan PHP files. -->
 	<arg name="extensions" value="php"/>
