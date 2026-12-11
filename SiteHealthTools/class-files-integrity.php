@@ -40,6 +40,14 @@ class Files_Integrity extends Site_Health_Tool {
 
 		$checksums = $this->call_checksum_api();
 
+		if ( empty( $checksums ) ) {
+			\wp_send_json_error(
+				array(
+					'message' => '<div class="notice notice-warning inline"><p>' . \esc_html__( 'The WordPress checksums are unavailable. No files were checked.', 'site-health-tools' ) . '</p></div>',
+				)
+			);
+		}
+
 		$files = $this->parse_checksum_results( $checksums );
 
 		$this->create_the_response( $files );
